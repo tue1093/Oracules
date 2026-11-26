@@ -30,7 +30,8 @@ public class Oracules {
         }
     }
 
-
-
-
+    public String listarOraculo(int codigo) {
+        Oraculo o = oraculos.get(codigo);
+        return o.toString();
+    }
 }
